@@ -1,1 +1,35 @@
-Welcome to the mutelink-releases wiki!
+# Mutelink
+
+自分の声を相手に伝えることなく、VRChatで会話するためのWindowsアプリです。
+話した言葉(またはキーボードで打った文章)を文字にして、合成音声やチャットボックスで届けます。
+
+アプリ本体は無料です。BOOTHで、機能を広げる支援版(有料のライセンス)も配布しています。
+
+## ダウンロード
+
+- [最新のインストーラー(Releases)](https://github.com/utyujinn/mutelink-releases/releases)
+- BOOTHのページからもダウンロードできます
+
+## はじめかた
+
+1. インストーラー(`Mutelink_x.x.x_x64-setup.exe`)を実行します。管理者権限は要りません。
+   - 「WindowsによってPCが保護されました」と表示されたときは、「詳細情報」→「実行」で進めてください。
+2. [VB-Audio Virtual Cable](https://vb-audio.com/Cable/)(無料)をインストールします。読み上げた声を、VRChatのマイクに流すために使います。
+3. Mutelinkを起動すると、「クイックセットアップ」が始まります。案内のとおりに進めてください。音声認識、読み上げの声、マイクとスピーカー、VRChat側の設定まで、順番に設定できます。
+4. チャットボックスを使うときは、VRChatのOSCを有効にします(リングメニュー > Options > OSC > Enabled)。
+
+## 必要なもの
+
+- Windows 10/11
+- VB-Audio Virtual Cable(声を流すときに必要です。チャットボックスだけなら不要です)
+- VRChat
+- SteamVR(任意。VR内の画面と、コントローラーでの操作を使うときだけ必要です)
+
+## ページ一覧
+
+- [Q&A](Q%26A): うまく動かないときや、よくある疑問
+- [更新履歴](更新履歴): バージョンごとの変更点
+
+## お問い合わせ
+
+不具合やご質問は、BOOTHのメッセージ、または、作者のXアカウント([@nktssbat](https://x.com/nktssbat))までお願いします。
