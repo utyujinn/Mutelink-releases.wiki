@@ -1,5 +1,7 @@
 # Mutelink
 
+(このWikiは、日本語のみです。 / This wiki is in Japanese only.)
+
 自分の声を相手に伝えることなく、VRChatで会話するためのWindowsアプリです。
 話した言葉(またはキーボードで打った文章)を文字にして、合成音声やチャットボックスで届けます。
 
@@ -8,7 +10,7 @@
 ## ダウンロード
 
 - [最新のインストーラー(Releases)](https://github.com/utyujinn/mutelink-releases/releases)
-- BOOTHのページからもダウンロードできます
+- [BOOTHの商品ページ](https://utyujin.booth.pm/items/8914909)からもダウンロードできます。支援版の購入と、利用規約・返金・免責の案内も、こちらにあります
 
 ## はじめかた
 
@@ -16,7 +18,8 @@
    - 「WindowsによってPCが保護されました」と表示されたときは、「詳細情報」→「実行」で進めてください。
 2. [VB-Audio Virtual Cable](https://vb-audio.com/Cable/)(無料)をインストールします。読み上げた声を、VRChatのマイクに流すために使います。
 3. Mutelinkを起動すると、「クイックセットアップ」が始まります。案内のとおりに進めてください。音声認識、読み上げの声、マイクとスピーカー、VRChat側の設定まで、順番に設定できます。
-4. チャットボックスを使うときは、VRChatのOSCを有効にします(リングメニュー > Options > OSC > Enabled)。
+4. VRChatの設定 > オーディオ で、マイクを「CABLE Output」にします。**「既定(Default)」のままにしないでください。** Mutelinkは、選んだマイクをWindowsの既定の録音デバイスにするため、「既定」のままだと、あなたの地声がVRChatに流れます。
+5. チャットボックスを使うときは、VRChatのOSCを有効にします(リングメニュー > Options > OSC > Enabled)。
 
 ## 必要なもの
 
