@@ -14,9 +14,9 @@
 
 ## はじめかた
 
-1. インストーラー(`Mutelink_x.x.x_x64-setup.exe`)を実行します。管理者権限は要りません。
+1. [VB-Audio Virtual Cable](https://vb-audio.com/Cable/)(無料)をインストールします。読み上げた声を、VRChatのマイクに流すために使います。**Mutelinkより先に**入れてください(声を流さず、チャットボックスだけで使うなら、要りません)。
+2. インストーラー(`Mutelink_x.x.x_x64-setup.exe`)を実行します。管理者権限は要りません。
    - 「WindowsによってPCが保護されました」と表示されたときは、「詳細情報」→「実行」で進めてください。
-2. [VB-Audio Virtual Cable](https://vb-audio.com/Cable/)(無料)をインストールします。読み上げた声を、VRChatのマイクに流すために使います。
 3. Mutelinkを起動すると、「クイックセットアップ」が始まります。案内のとおりに進めてください。音声認識、読み上げの声、マイクとスピーカー、VRChat側の設定まで、順番に設定できます。
 4. VRChatの設定 > オーディオ で、マイクを「CABLE Output」にします。**「既定(Default)」のままにしないでください。** Mutelinkは、選んだマイクをWindowsの既定の録音デバイスにするため、「既定」のままだと、あなたの地声がVRChatに流れます。
 5. チャットボックスを使うときは、VRChatのOSCを有効にします(リングメニュー > Options > OSC > Enabled)。
