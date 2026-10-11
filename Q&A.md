@@ -27,7 +27,7 @@
 ---
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-update.png" width="720" alt="アップデートを確認"><br><sub>設定 > その他 のアップデート</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-update.png" width="610" alt="アップデートを確認"><br><sub>設定 > その他 のアップデート</sub></p>
 <!-- img:end -->
 
 ## 音声認識
@@ -106,7 +106,7 @@ Irodori-TTSは、読み上げがオンになった時点で、裏でモデルを
 
 任意です。SteamVRがなくても、アプリは使えます。くわしくは、[VR機能](VR機能)を見てください。
 
-デスクトップでVRChatを操作している場合は、グローバルなキーボードショートカットでも、送信や送信の取り消し、言語の切り替えができます(設定 > ホットキー)。既定では、Ctrl+Enterで語尾1を送ります(Mutelinkの起動中は、ほかのアプリでCtrl+Enterが使えなくなります。[設定](設定#ホットキー)で変えられます)。
+デスクトップでVRChatを操作している場合は、グローバルなキーボードショートカットでも、送信や送信の取り消し、言語の切り替えができます(設定 > ホットキー)。既定では、何も割り当てていません(割り当てた組み合わせは、Mutelinkの起動中、ほかのアプリでは使えなくなるためです。[設定](設定#ホットキー)で、好きな組み合わせを割り当てられます)。
 
 ---
 
