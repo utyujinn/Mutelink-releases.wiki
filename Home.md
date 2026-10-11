@@ -51,4 +51,4 @@
 
 ## お問い合わせ
 
-不具合やご質問は、BOOTHのメッセージ、または、作者のXアカウント([@nktssbat](https://x.com/nktssbat))までお願いします。
+不具合やご質問は、BOOTHのメッセージ、または、作者のXアカウント([@nktssbat](https://x.com/nktssbat) 又は [@yuki54625](https://x.com/yuki54625))までお願いします。
