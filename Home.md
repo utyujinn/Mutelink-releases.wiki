@@ -1,3 +1,8 @@
+<!-- img:start -->
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-icon.png" width="120" alt="Mutelinkのアイコン"></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-banner.png" width="640" alt="Mutelink"></p>
+<!-- img:end -->
+
 # Mutelink
 (このWikiは、日本語のみです。 / This wiki is in Japanese only.)
 
@@ -5,6 +10,10 @@
 話した言葉(またはキーボードで打った文章)を文字にして、合成音声やチャットボックスで届けます。
 
 アプリ本体は無料です。BOOTHで、機能を広げる支援版(有料のライセンス)も配布しています。
+
+<!-- img:start -->
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-overview.png" width="720" alt="メイン画面の全体"><br><sub>Mutelinkのメイン画面</sub></p>
+<!-- img:end -->
 
 ## ダウンロード
 

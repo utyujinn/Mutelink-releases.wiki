@@ -26,6 +26,10 @@
 
 ---
 
+<!-- img:start -->
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-update.png" width="720" alt="アップデートを確認"><br><sub>設定 > その他 のアップデート</sub></p>
+<!-- img:end -->
+
 ## 音声認識
 
 ### 音声認識のエンジンは、どれを選べばいいですか
@@ -42,6 +46,10 @@
 クラウドを選ぶと、マイクの音声が、MicrosoftまたはGoogleのサーバーに送られます。送りたくない場合は、ローカル(Whisper / Parakeet)を選んでください。
 
 ローカルのモデルは、選ぶときに初回のダウンロードが必要です。ネットワークが切れても、ダウンロードは続きから再開できます。
+
+<!-- img:start -->
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-general-stt.png" width="440" alt="設定 > 一般(音声認識)"><br><sub>設定 > 一般 の音声認識</sub></p>
+<!-- img:end -->
 
 ### 言語サイクルとは何ですか
 
@@ -75,6 +83,10 @@
 - インストール時に、約4.2GBのダウンロード
 
 インストールと、標準の声での読み上げは無料です。購入する前に、無料の範囲で、お使いのPCで動くことを確認してください。
+
+<!-- img:start -->
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-irodori-requirements.png" width="380" alt="Irodori-TTSの動作条件の表示"><br><sub>動作条件の表示</sub></p>
+<!-- img:end -->
 
 ### Irodori-TTSで、最初の読み上げだけが遅いです
 
