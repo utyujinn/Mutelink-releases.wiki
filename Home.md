@@ -1,6 +1,6 @@
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-icon.png" width="120" alt="Mutelinkのアイコン"></p>
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-banner.png" width="640" alt="Mutelink"></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/home-icon.png" width="120" alt="Mutelinkのアイコン"></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/home-banner.png" width="640" alt="Mutelink"></p>
 <!-- img:end -->
 
 # Mutelink
@@ -12,12 +12,12 @@
 アプリ本体は無料です。BOOTHで、機能を広げる支援版(有料のライセンス)も配布しています。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/home-overview.png" width="720" alt="メイン画面の全体"><br><sub>Mutelinkのメイン画面</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/home-overview.png" width="720" alt="メイン画面の全体"><br><sub>Mutelinkのメイン画面</sub></p>
 <!-- img:end -->
 
 ## ダウンロード
 
-- [最新のインストーラー(Releases)](https://github.com/utyujinn/mutelink-releases/releases)
+- [最新のインストーラー(Releases)](https://github.com/utyujinn/Mutelink-releases/releases)
 - [BOOTHの商品ページ](https://utyujin.booth.pm/items/8914909)からもダウンロードできます。支援版の購入と、利用規約・返金・免責の案内も、こちらにあります
 
 ## はじめかた

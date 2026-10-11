@@ -11,7 +11,7 @@ SteamVRを使うと、VRの中でも、Mutelinkを操作できます。VRの機�
 VRの画面が出ないときは、[トラブルシューティング](トラブルシューティング)を見てください。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-status.png" width="429" alt="VRの接続表示と「再接続」"><br><sub>「VR: 接続済み」と、「VR: 未接続」+「再接続」</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-status.png" width="429" alt="VRの接続表示と「再接続」"><br><sub>「VR: 接続済み」と、「VR: 未接続」+「再接続」</sub></p>
 <!-- img:end -->
 
 ## VR内の画面
@@ -22,15 +22,15 @@ VRの中では、次の画面が出ます。
 - **VRキーボード**: VRの中で、文字を入力します。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-hud.png" width="584" alt="VR内の確認/破棄の画面(HUD)"><br><sub>確認/破棄の画面(HUD)</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-hud.png" width="584" alt="VR内の確認/破棄の画面(HUD)"><br><sub>確認/破棄の画面(HUD)</sub></p>
 <!-- img:end -->
 
 ## コントローラーのホットキー
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-controller-diagram.png" width="560" alt="コントローラーの図(押し方の名前つき)"><br><sub>押し方の名前と、ボタンの位置</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-controller-diagram.png" width="560" alt="コントローラーの図(押し方の名前つき)"><br><sub>押し方の名前と、ボタンの位置</sub></p>
 
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-hotkey-vr.png" width="520" alt="設定 > ホットキー(VRコントローラー部分)"><br><sub>設定 > ホットキー(VRコントローラー)</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/settings-hotkey-vr.png" width="520" alt="設定 > ホットキー(VRコントローラー部分)"><br><sub>設定 > ホットキー(VRコントローラー)</sub></p>
 <!-- img:end -->
 
 左右の手の、グリップ、トリガー、スティックの押し込みなどに、好きな操作を割り当てられます(設定 > ホットキー)。割り当てられるのは、次のものです。
@@ -70,11 +70,11 @@ VRの中では、次の画面が出ます。
 
 <!-- img:start -->
 <table>
-<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-kana.png" width="380" alt="かな"><br><sub>かな</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-template.png" width="380" alt="テンプレ"><br><sub>テンプレ</sub></td></tr>
-<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-english.png" width="380" alt="英字"><br><sub>英字</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-numsym.png" width="380" alt="?123"><br><sub>?123</sub></td></tr>
+<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-kana.png" width="380" alt="かな"><br><sub>かな</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-template.png" width="380" alt="テンプレ"><br><sub>テンプレ</sub></td></tr>
+<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-english.png" width="380" alt="英字"><br><sub>英字</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-numsym.png" width="380" alt="?123"><br><sub>?123</sub></td></tr>
 </table>
 
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-bottom.png" width="720" alt="VRキーボードの下の語尾ボタンと右の操作ブロック"><br><sub>右の操作ブロックと、下の語尾ボタン</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-bottom.png" width="720" alt="VRキーボードの下の語尾ボタンと右の操作ブロック"><br><sub>右の操作ブロックと、下の語尾ボタン</sub></p>
 <!-- img:end -->
 
 右手のグリップを、ダブルクリックすると(既定)、VRキーボードが出ます。もう一度ダブルクリックすると、消えます。編集したら、キーボードの下に並ぶ語尾ボタン(1〜10番。左上の1番は、文字の書かれていないボタンで、語尾を付けずに送ります。文末の「。」「.」「？」「?」は、1文字、チャットボックスでは消えます。くわしくは[基本の使い方](基本の使い方#送る語尾ボタン))を押して送ります。コントローラーのホットキーでも、送れます。右スティックを押し込むと(単押し、既定)、入力中の文章が、全部消えます。
@@ -96,7 +96,7 @@ VRの中では、次の画面が出ます。
 
 <!-- img:start -->
 <table>
-<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-flick.png" width="380" alt="フリックで文字を選ぶ"><br><sub>フリックで文字を選ぶ</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-dakuten-punct.png" width="380" alt="「小゛゜」キーと「、。？！」キー"><br><sub>「小゛゜」キーと「、。？！」キー</sub></td></tr>
+<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-flick.png" width="380" alt="フリックで文字を選ぶ"><br><sub>フリックで文字を選ぶ</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-dakuten-punct.png" width="380" alt="「小゛゜」キーと「、。？！」キー"><br><sub>「小゛゜」キーと「、。？！」キー</sub></td></tr>
 </table>
 <!-- img:end -->
 
@@ -122,7 +122,7 @@ VRの中では、次の画面が出ます。
 
 <!-- img:start -->
 <table>
-<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-template-flick.png" width="380" alt="フリックでグループを選ぶ"><br><sub>フリックでグループを選ぶ</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-templates.png" width="380" alt="設定 > テンプレート"><br><sub>設定 > テンプレート</sub></td></tr>
+<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-template-flick.png" width="380" alt="フリックでグループを選ぶ"><br><sub>フリックでグループを選ぶ</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/settings-templates.png" width="380" alt="設定 > テンプレート"><br><sub>設定 > テンプレート</sub></td></tr>
 </table>
 <!-- img:end -->
 
@@ -135,7 +135,7 @@ VRの中では、次の画面が出ます。
 
 <!-- img:start -->
 <table>
-<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-kb-position.png" width="380" alt="「開いた位置に固定」"><br><sub>「開いた位置に固定」</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-vr-general.png" width="380" alt="設定 > 一般 のVR関連"><br><sub>設定 > 一般 のVR関連</sub></td></tr>
+<tr><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-kb-position.png" width="380" alt="「開いた位置に固定」"><br><sub>「開いた位置に固定」</sub></td><td align="center" valign="top"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/settings-vr-general.png" width="380" alt="設定 > 一般 のVR関連"><br><sub>設定 > 一般 のVR関連</sub></td></tr>
 </table>
 <!-- img:end -->
 
@@ -148,5 +148,5 @@ VRの中では、次の画面が出ます。
 キーの不透明度や、アクセントカラー、フォントは、設定 > 外観 で変えられます。VRの背景画像は、支援版で設定できます([支援版](支援版))。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-appearance.png" width="380" alt="VRオーバーレイの見た目(アクセントカラーなど)"><br><sub>アクセントカラーなどを変えた例</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/vr-appearance.png" width="380" alt="VRオーバーレイの見た目(アクセントカラーなど)"><br><sub>アクセントカラーなどを変えた例</sub></p>
 <!-- img:end -->

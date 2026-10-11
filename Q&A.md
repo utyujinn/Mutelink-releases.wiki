@@ -22,12 +22,12 @@
 
 ### アプリが新しくなったことは、どうやって分かりますか
 
-新しいバージョンが出ると、アプリの中でお知らせします。設定 > その他 の「アップデートを確認」からも、確認できます。最新版は[Releases](https://github.com/utyujinn/mutelink-releases/releases)にもあります。
+新しいバージョンが出ると、アプリの中でお知らせします。設定 > その他 の「アップデートを確認」からも、確認できます。最新版は[Releases](https://github.com/utyujinn/Mutelink-releases/releases)にもあります。
 
 ---
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-update.png" width="610" alt="アップデートを確認"><br><sub>設定 > その他 のアップデート</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/qa-update.png" width="610" alt="アップデートを確認"><br><sub>設定 > その他 のアップデート</sub></p>
 <!-- img:end -->
 
 ## 音声認識
@@ -48,7 +48,7 @@
 ローカルのモデルは、選ぶときに初回のダウンロードが必要です。ネットワークが切れても、ダウンロードは続きから再開できます。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-general-stt.png" width="520" alt="設定 > 一般(音声認識)"><br><sub>設定 > 一般 の音声認識</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/settings-general-stt.png" width="520" alt="設定 > 一般(音声認識)"><br><sub>設定 > 一般 の音声認識</sub></p>
 <!-- img:end -->
 
 ### 言語サイクルとは何ですか
@@ -85,7 +85,7 @@
 インストールと、標準の声での読み上げは無料です。購入する前に、無料の範囲で、お使いのPCで動くことを確認してください。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/qa-irodori-requirements.png" width="380" alt="Irodori-TTSの動作条件の表示"><br><sub>動作条件の表示</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/Mutelink-releases/wiki/images/qa-irodori-requirements.png" width="380" alt="Irodori-TTSの動作条件の表示"><br><sub>動作条件の表示</sub></p>
 <!-- img:end -->
 
 ### Irodori-TTSで、最初の読み上げだけが遅いです
