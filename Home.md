@@ -1,8 +1,4 @@
 # Mutelink
-<img width="1400" height="547" alt="B_preview" src="https://github.com/user-attachments/assets/24462dbc-9b0f-4d0c-bec9-6c45b6da17ff" />
-
-<img width="512" height="512" alt="mutelink-icon" src="https://github.com/user-attachments/assets/00a51ced-c883-412d-9dbf-5553660a7c35" />
-
 (このWikiは、日本語のみです。 / This wiki is in Japanese only.)
 
 自分の声を相手に伝えることなく、VRChatで会話するためのWindowsアプリです。
