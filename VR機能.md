@@ -11,26 +11,24 @@ SteamVRを使うと、VRの中でも、Mutelinkを操作できます。VRの機�
 VRの画面が出ないときは、[トラブルシューティング](トラブルシューティング)を見てください。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-status.png" width="720" alt="VRの接続表示と「再接続」"><br><sub>「VR: 接続済み」と、「VR: 未接続」+「再接続」</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-status.png" width="429" alt="VRの接続表示と「再接続」"><br><sub>「VR: 接続済み」と、「VR: 未接続」+「再接続」</sub></p>
 <!-- img:end -->
 
 ## VR内の画面
 
 VRの中では、次の画面が出ます。
 
-- **確認/破棄の画面(HUD)**: 認識された文章を、VRの中で確認するための表示です。この画面にボタンはありません。送るときや破棄するときは、コントローラーのホットキーか、VRキーボードを使います。自動で表示するかどうかは、設定 > 一般 の「発話プレビューの自動表示」で選べます(「常に表示する」「Autoモードの時のみ表示しない」「表示しない」)。
-- **VRキーボード**: VRの中で、文字を入力します(開発中の機能です)。
+- **確認/破棄の画面(HUD)**: 認識された文章を、VRの中で確認するための表示です。この画面にボタンはありません。送るときや破棄するときは、コントローラーのホットキーか、VRキーボードを使います。自動で表示するかどうかは、設定 > 一般 の「発話プレビューの自動表示」で選べます(「常に表示する」「Autoモードの時のみ表示しない」「表示しない」)。初期設定は「Autoモードの時のみ表示しない」なので、Autoモードで送った文章は、この画面には出ません。「常に表示する」にしているときだけ、Autoで送った文章が、ごく短い時間だけ、表示されます。
+- **VRキーボード**: VRの中で、文字を入力します。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-hud.png" width="720" alt="VR内の確認/破棄の画面(HUD)"><br><sub>確認/破棄の画面(HUD)</sub></p>
-
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-hud-fade.png" width="380" alt="Autoで送った文章が少し表示されてから消える"><br><sub>Autoで送った文章は、少し表示されてから消えます</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-hud.png" width="584" alt="VR内の確認/破棄の画面(HUD)"><br><sub>確認/破棄の画面(HUD)</sub></p>
 <!-- img:end -->
 
 ## コントローラーのホットキー
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-controller-diagram.png" width="720" alt="コントローラーの図(押し方の名前つき)"><br><sub>押し方の名前と、ボタンの位置</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-controller-diagram.png" width="560" alt="コントローラーの図(押し方の名前つき)"><br><sub>押し方の名前と、ボタンの位置</sub></p>
 
 <p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-hotkey-vr.png" width="440" alt="設定 > ホットキー(VRコントローラー部分)"><br><sub>設定 > ホットキー(VRコントローラー)</sub></p>
 <!-- img:end -->
