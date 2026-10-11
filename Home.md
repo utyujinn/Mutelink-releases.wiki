@@ -26,6 +26,7 @@
 - Windows 10/11
 - VB-Audio Virtual Cable(声を流すときに必要です。チャットボックスだけなら不要です)
 - VRChat
+- NVIDIAのGPU(任意。Irodori-TTSを使うときだけ必要です)
 - SteamVR(任意。VR内の画面と、コントローラーでの操作を使うときだけ必要です)
 
 ## ページ一覧
