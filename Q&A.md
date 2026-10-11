@@ -48,7 +48,7 @@
 ローカルのモデルは、選ぶときに初回のダウンロードが必要です。ネットワークが切れても、ダウンロードは続きから再開できます。
 
 <!-- img:start -->
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-general-stt.png" width="440" alt="設定 > 一般(音声認識)"><br><sub>設定 > 一般 の音声認識</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-general-stt.png" width="520" alt="設定 > 一般(音声認識)"><br><sub>設定 > 一般 の音声認識</sub></p>
 <!-- img:end -->
 
 ### 言語サイクルとは何ですか

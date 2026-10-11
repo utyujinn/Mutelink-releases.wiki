@@ -30,7 +30,7 @@ VRの中では、次の画面が出ます。
 <!-- img:start -->
 <p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/vr-controller-diagram.png" width="560" alt="コントローラーの図(押し方の名前つき)"><br><sub>押し方の名前と、ボタンの位置</sub></p>
 
-<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-hotkey-vr.png" width="440" alt="設定 > ホットキー(VRコントローラー部分)"><br><sub>設定 > ホットキー(VRコントローラー)</sub></p>
+<p align="center"><img src="https://github.com/utyujinn/mutelink-releases/wiki/images/settings-hotkey-vr.png" width="520" alt="設定 > ホットキー(VRコントローラー部分)"><br><sub>設定 > ホットキー(VRコントローラー)</sub></p>
 <!-- img:end -->
 
 左右の手の、グリップ、トリガー、スティックの押し込みなどに、好きな操作を割り当てられます(設定 > ホットキー)。割り当てられるのは、次のものです。
